@@ -1,0 +1,4 @@
+EMPIRE TRADING JOURNAL (PWA)
+1) Mets TOUS ces fichiers dans le même dossier de ton hébergeur (Netlify, GitHub Pages, Cloudflare Pages).
+2) Ouvre le lien https obtenu dans Chrome (Android) : menu ⋮ > Installer l'application.
+3) Tes données restent dans le navigateur de chaque appareil : fais des sauvegardes (Paramètres).
